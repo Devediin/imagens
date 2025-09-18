@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Cura Critica (30%)",
+    "image_path": "images/vida30.png",
+    "hotkey": "3",
+    "priority": 1,
+    "enabled": true
+  },
+  {
+    "name": "Cura Baixa (50%)",
+    "image_path": "images/vida50.png",
+    "hotkey": "1",
+    "priority": 2,
+    "enabled": true
+  },
+  {
+    "name": "Cura Media (80%)",
+    "image_path": "images/vida80.png",
+    "hotkey": "1",
+    "priority": 3,
+    "enabled": true
+  },
+  {
+    "name": "Mana Baixa (50%)",
+    "image_path": "images/mana50.png",
+    "hotkey": "2",
+    "priority": 4,
+    "enabled": true
+  }
+]

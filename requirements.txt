@@ -1,0 +1,8 @@
+mss
+opencv-python
+numpy
+pyautogui
+keyboard
+pygetwindow
+Pillow
+pywin32
